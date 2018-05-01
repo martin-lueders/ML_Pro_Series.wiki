@@ -41,6 +41,7 @@ Finally, the small buttons in the transport section can initialise (_I_), random
 
 ![Memory Sequencer](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/Memory_Sequencer.png)
 
+The Memory Sequencer shares many features with the Analogue Sequencer. In particular, the transport section is identical. However, instead of three independent rows, it contains one _memory_ or _input_ row, which is used to write voltages into a buffer, and two sequencer rows which read out this common buffer, usually at different speeds or within different ranges. 
 
 
 
