@@ -29,6 +29,8 @@ The main outputs are _Out_, _Gate_ and _Trigger_. The value of _Out_ is determin
 
 The _First_ and _Last_ jacks give 10V for the first or last step, respectively, 0V otherwise.
 
+Finally, the small buttons in the transport section can initialise (_I_), randomise (_R_), copy (_C_) and paste (_P_) the voltage part (red) or the trigger part (blue) of a row. The copy/paste buffer also works between different instances of the analogue sequencer and also for the memory sequencer. (see tips and tricks below).
+
 
 
 
