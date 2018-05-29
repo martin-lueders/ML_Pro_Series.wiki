@@ -33,8 +33,11 @@ The _Trigger_ output sends a 1ms pulse whenever the output pitch changes.
 
 ## Memory section
 
+**Quantum Multiverse** has a memory section with 8 memory slots.
+
 ![Memory Section](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/QU_memory.png)
 
+The current selection of notes can be stored into one of the memory locations by clicking on the corresponding _Write_ LED button, or by sending a pulse to the _Write_ input jack. A memory slot can be read back into the active note selection by using the corresponding _Read_ buttons or jacks.
 
 
 
