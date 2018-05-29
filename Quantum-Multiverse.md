@@ -23,8 +23,20 @@ The quantiser section consists of 8 independent, identical rows. Each row on it'
 
 The _Mode_ switches determine how the input voltage is quantised to the given scale:
 
-* Closest
-* Last
-* Strict
+* _Closest_: The incoming pitch is always quantised to the closest allowed semitone. If two possible tones are equally far from the incoming note, the _Up_/_Down_ switch determines which one is chosen.
+* _Last_: The _Out_ pitch is kept until the _In_ pitch matches a selected semitone. Only then, the output pitch is updated.
+* _Strict_: The incoming pitch is always quantised to the next allows semitone in the direction, given by the _Up_/_Down_ switch.
+
+The _Gate_ goes high (10V) whenever there is a "pitch match". In the _Closest_ and _Strict_ settings, this is always the case, and _Gate_ is always high, except short 0V dips when a the output pitch changes. In the _Last_ mode, _Gate_ is only high when the input pitch matches an allowed semitone.
+
+The _Trigger_ output sends a 1ms pulse whenever the output pitch changes.
+
+## Memory section
+
+![Memory Section](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/QU_memory.png)
+
+
+
+
 
 
