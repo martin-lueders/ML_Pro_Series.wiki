@@ -1,6 +1,4 @@
 
-## Sequencer Pack
-
 ### The Analogue Sequencer
 
 ![Analog Sequencer](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/Analog_Sequencer.png)
