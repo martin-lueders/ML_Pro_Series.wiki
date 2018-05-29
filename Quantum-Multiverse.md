@@ -11,3 +11,6 @@ This section applies to all 8 quantiser rows of the module. Allowed semitones ca
 1. By clicking on the LED buttons
 2. By sending the corresponding pitch CV (V/Oct) to the _Note_ jack and a trigger pulse to _On_, _Off_ or _Toggle_.
 
+The _Transpose_ input transposes the scale, rather than the pitch of the output. As an example, a C-minor selection, as in the picture, combined with a _F_ V/Oct value on the _Transpose_ jack will output only notes of the F minor scale. The range of notes still is the same as of the quantiser input voltage. E.g. if the signal is a triangular LFO in the range of 0V to 1V, the output notes still will go from C4 to C5 (depending on the VCO module), but stepping through C-F-G#-C.
+
+The _Spread_ knob and CV input affects how the CV inputs of the various quantizer rows are normalled if no cable is connected.
