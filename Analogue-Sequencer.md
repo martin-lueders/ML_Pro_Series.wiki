@@ -16,7 +16,6 @@ Each row consists of three main sections:
 
 ![Analog Sequencer Transport](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_transport.png)
 
-
 In the transport section, there are 4 trigger inputs for _forward (>)_, _backward (<)_, _random (Rand)_ and _reset (Reset)_. _reset_, which can also be invoked by the red button under the jack, puts the sequencer in the reset-stage, which is before step 1 and after step 16.
 
 The region of active steps can be set with the _Min_ and _Max_ knobs and the corresponding CV inputs. _Stride_ determines how many steps are progressed for each trigger on _forward_ or _backward_.
