@@ -1,25 +1,35 @@
 
-### The Analogue Sequencer
+## The Analogue Sequencer
 
 ![Analog Sequencer](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/Analog_Sequencer.png)
 
 This module emulates a typical analogue 3 row, 16 step sequencer. It contains 3 identical sequencer rows.
+
+![Analog Sequencer Row](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_row.png)
+
 Each row consists of three main sections:
 * Transport section on the left,
-* Steps section in the middle,
+* Step value section in the middle,
 * Output section on the right.
 
-**Transport section**
+### Transport section
+
+![Analog Sequencer Transport](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_transport.png)
+
 
 In the transport section, there are 4 trigger inputs for _forward (>)_, _backward (<)_, _random (Rand)_ and _reset (Reset)_. _reset_, which can also be invoked by the red button under the jack, puts the sequencer in the reset-stage, which is before step 1 and after step 16.
 
 The region of active steps can be set with the _Min_ and _Max_ knobs and the corresponding CV inputs. _Stride_ determines how many steps are progressed for each trigger on _forward_ or _backward_.
 
-**Steps section**
+### Values section
+
+![Analog Sequencer Values](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_values.png)
 
 For each step, there is a knob setting the voltage for that step. The LED button underneath indicates the active step and can also be used to manually select a step. The switch for every step determines the mode: in the upper position the step is active, including trigger and gate signals. In the middle position, the step is used, but no trigger and 0 gate is given, and in the lower position, the step is skipped.
 
-**Output section**
+### Output section
+
+![Analog Sequencer Transport](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_transport.png)
 
 The main outputs are _Out_, _Gate_ and _Trigger_. The value of _Out_ is determined by the knob for the active step, scaled to the selected _Range_, plus the voltage on the _Transpose_ input. The red switch determines whether the voltage is quantized to semitones (_s_), octaves (_o_) or unquantized (_-_).
 
