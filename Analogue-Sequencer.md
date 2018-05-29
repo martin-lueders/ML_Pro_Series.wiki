@@ -1,7 +1,7 @@
 
 ## The Analogue Sequencer
 
-![Analog Sequencer](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/Analog_Sequencer.png)
+![Analog Sequencer](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/Analogue_Sequencer.png)
 
 This module emulates a typical analogue 3 row, 16 step sequencer. It contains 3 identical sequencer rows.
 
