@@ -21,6 +21,10 @@ In the transport section, there are 4 trigger inputs for _forward (>)_, _backwar
 
 The region of active steps can be set with the _Min_ and _Max_ knobs and the corresponding CV inputs. _Stride_ determines how many steps are progressed for each trigger on _forward_ or _backward_.
 
+The small buttons in the transport section can initialise (_I_), randomise (_R_), copy (_C_) and paste (_P_) the voltage part (red) or the trigger part (blue) of a row. The copy/paste buffer also works between different instances of the analogue sequencer and also for the memory sequencer. (see tips and tricks below).
+
+
+
 ### Values section
 
 ![Analog Sequencer Values](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_values.png)
@@ -29,13 +33,11 @@ For each step, there is a knob setting the voltage for that step. The LED button
 
 ### Output section
 
-![Analog Sequencer Transport](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_transport.png)
+![Analog Sequencer Output](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/AS_outputs.png)
 
 The main outputs are _Out_, _Gate_ and _Trigger_. The value of _Out_ is determined by the knob for the active step, scaled to the selected _Range_, plus the voltage on the _Transpose_ input. The red switch determines whether the voltage is quantized to semitones (_s_), octaves (_o_) or unquantized (_-_).
 
 The _First_ and _Last_ jacks give 10V for the first or last step, respectively, 0V otherwise.
-
-Finally, the small buttons in the transport section can initialise (_I_), randomise (_R_), copy (_C_) and paste (_P_) the voltage part (red) or the trigger part (blue) of a row. The copy/paste buffer also works between different instances of the analogue sequencer and also for the memory sequencer. (see tips and tricks below).
 
 
 
