@@ -28,6 +28,9 @@ The lower two rows, which are the _sequencer rows_ work in a similar way to the 
 
 ### Memory section
 
+![Memory Sequencer Memory Section](https://github.com/martin-lueders/ML_Pro_Series/blob/master/Screenshots/MS_memory.png)
+
+
 On the right of the Memory Sequencer is a section, containing a bank of 8 memory slots. Each can contain a set of 16 voltages. The _Write_ buttons snd jacks transfer the current buffer into the corresponding memory slot, while _Read_ reads them back into the active buffer.  
 
 A trigger pulse on the _Pull_ jack reads only the value for the active step from the memory into the current buffer. In this way, different stored sequences can be slowly morphed.
