@@ -40,6 +40,5 @@ The _Trigger_ output sends a 1ms pulse whenever the output pitch changes.
 The current selection of notes can be stored into one of the memory locations by clicking on the corresponding _Write_ LED button, or by sending a pulse to the _Write_ input jack. A memory slot can be read back into the active note selection by using the corresponding _Read_ buttons or jacks.
 
 
-
-
-
+A great demonstration video was made by Omri Cohen:
+[Demonstration Video](https://www.youtube.com/watch?v=xTh5fwW2gQE&feature=youtu.be)
