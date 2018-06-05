@@ -9,3 +9,6 @@ The manuals for the ML Pro Series modules can be found here:
 
 [Sequencer Pack](https://github.com/martin-lueders/ML_Pro_Series/wiki/Sequencer-Pack)
 
+
+For any bug reports or other comments, please use the Issue tracker on this site.
+
