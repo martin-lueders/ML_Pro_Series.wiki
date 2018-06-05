@@ -1,4 +1,4 @@
-The plugins are now available at the [VCV Rack plugin store](https://vcvrack.com/plugins.html#Lueders).
+The plugins are available at the [VCV Rack plugin store](https://vcvrack.com/plugins.html#Lueders).
 
 ![ML_modules_Pro](https://github.com/martin-lueders/ML_Pro_Series/raw/master/Screenshots/ML_modules_Pro.png)
 
