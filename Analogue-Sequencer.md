@@ -38,7 +38,7 @@ The main outputs are _Out_, _Gate_ and _Trigger_. The value of _Out_ is determin
 
 The _First_ and _Last_ jacks give 10V for the first or last step, respectively, 0V otherwise.
 
-
+An video tutorial can be found [here](https://www.youtube.com/watch?v=-2N54Tn570s&t=2s).
 
 
 
