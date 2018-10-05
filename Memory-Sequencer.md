@@ -35,5 +35,5 @@ On the right of the Memory Sequencer is a section, containing a bank of 8 memory
 
 A trigger pulse on the _Pull_ jack reads only the value for the active step from the memory into the current buffer. In this way, different stored sequences can be slowly morphed.
 
- 
+ A video tutorial can be found [here](https://www.youtube.com/watch?v=115kYvBtALg)
 
